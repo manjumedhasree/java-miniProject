@@ -51,7 +51,7 @@ src/
 1. Clone the repository:
 
 ```
-git clone https://github.com/your-username/student-management-system.git
+git clone https://github.com/manjumedhasree/java-student-management-system.git
 ```
 
 2. Import project into IntelliJ / Eclipse
